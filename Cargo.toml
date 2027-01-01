@@ -1,0 +1,21 @@
+[package]
+name = "tminus-refine"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Score named tiles as Met, Late, or Missed on logical ticks and receipt that demand set."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/tminus-refine"
+homepage = "https://github.com/SuperInstance/tminus-refine"
+keywords = ["tminus", "refine", "logical-tick"]
+categories = ["science"]
+
+[lib]
+name = "tminus_refine"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
