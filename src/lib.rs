@@ -102,8 +102,12 @@ pub enum RefineError {
         due_tick: u32,
         lead_ticks: u32,
     },
-    DuplicateTile { tile_id: u32 },
-    UnknownTile { tile_id: u32 },
+    DuplicateTile {
+        tile_id: u32,
+    },
+    UnknownTile {
+        tile_id: u32,
+    },
     RefinedAtDueOrAfter {
         tile_id: u32,
         refined_at: u32,
